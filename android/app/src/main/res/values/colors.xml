@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nueva paleta de colores principal -->
+    <color name="primary">#54b5c5</color>          <!-- Azul turquesa - color predominante -->
+    <color name="primary_dark">#3A8E9B</color>     <!-- Variación oscura del turquesa -->
+    <color name="primary_light">#7DD4E2</color>    <!-- Variación clara del turquesa -->
+    <color name="secondary">#ebcd91</color>        <!-- Beige/crema -->
+    <color name="accent">#de9c2b</color>           <!-- Amarillo/dorado -->
+    <color name="highlight">#b13362</color>        <!-- Rosa/fucsia -->
+    <color name="navy">#0f2147</color>             <!-- Azul oscuro/navy -->
+
+    <!-- Colores base -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F8F9FA</color>
+    <color name="gray_medium">#9E9E9E</color>
+    <color name="gray_dark">#424242</color>
+
+    <!-- Colores de estado -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#de9c2b</color>
+    <color name="error">#b13362</color>
+    <color name="info">#54b5c5</color>
+
+    <!-- Colores de prioridad de tareas -->
+    <color name="priority_high">#b13362</color>    <!-- Rosa/fucsia para alta -->
+    <color name="priority_medium">#de9c2b</color>  <!-- Amarillo/dorado para media -->
+    <color name="priority_low">#54b5c5</color>     <!-- Turquesa para baja -->
+
+    <!-- Colores de fondo -->
+    <color name="background">#FAFBFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_secondary">#ebcd91</color>
+
+    <!-- Colores de texto -->
+    <color name="text_primary">#0f2147</color>     <!-- Navy para texto principal -->
+    <color name="text_secondary">#5A6C7D</color>   <!-- Gris azulado para secundario -->
+    <color name="text_hint">#B0BEC5</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Colores adicionales para gradientes y sombras -->
+    <color name="gradient_start">#54b5c5</color>
+    <color name="gradient_end">#3A8E9B</color>
+    <color name="shadow">#1A000000</color>
+
+    <!-- Colores para diálogos de éxito/error -->
+    <color name="success_green">#4CAF50</color>
+    <color name="success_green_dark">#2E7D32</color>
+    <color name="error_red">#F44336</color>
+    <color name="error_red_dark">#C62828</color>
+</resources>

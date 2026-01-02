@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "982929997871",
+    "project_id": "focusstudy-8b20f",
+    "storage_bucket": "focusstudy-8b20f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982929997871:android:d041a921120625fb5e86da",
+        "android_client_info": {
+          "package_name": "com.example.focusstudy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlVENUN3lieXfcq8bE-uOL-WJtZuQ3rEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982929997871:android:de41f31d08c3f7a95e86da",
+        "android_client_info": {
+          "package_name": "com.example.proyecto_postgrado_pomodoro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlVENUN3lieXfcq8bE-uOL-WJtZuQ3rEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    style="@style/Widget.App.CardView">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <CheckBox
+                android:id="@+id/cbTaskCompleted"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/primary" />
+
+            <TextView
+                android:id="@+id/tvTaskTitle"
+                style="@style/TextAppearance.App.Headline2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:maxLines="2"
+                android:ellipsize="end"
+                tools:text="Completar proyecto de tesis" />
+
+            <ImageButton
+                android:id="@+id/btnTaskPlay"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Iniciar Pomodoro"
+                android:padding="6dp"
+                android:src="@android:drawable/ic_media_play"
+                android:tint="@color/primary" />
+
+            <ImageButton
+                android:id="@+id/btnTaskEdit"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Editar"
+                android:padding="6dp"
+                android:src="@android:drawable/ic_menu_edit"
+                android:tint="@color/gray_dark" />
+
+            <ImageButton
+                android:id="@+id/btnTaskDelete"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Eliminar"
+                android:padding="6dp"
+                android:src="@android:drawable/ic_menu_delete"
+                android:tint="@color/error" />
+        </LinearLayout>
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/tvTaskDescription"
+            style="@style/TextAppearance.App.Body1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginStart="40dp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:visibility="gone"
+            tools:visibility="visible"
+            tools:text="Revisar y finalizar el capítulo 3 del proyecto de investigación" />
+
+        <!-- Prioridad en texto -->
+        <TextView
+            android:id="@+id/tvPriority"
+            style="@style/TextAppearance.App.Body2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginStart="40dp"
+            android:textStyle="bold"
+            tools:text="Prioridad: Alta"
+            tools:textColor="@color/priority_high" />
+
+        <!-- Due date (si existe) -->
+        <TextView
+            android:id="@+id/tvDueDate"
+            style="@style/TextAppearance.App.Body2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:layout_marginStart="40dp"
+            android:textColor="@color/highlight"
+            android:visibility="gone"
+            tools:visibility="visible"
+            tools:text="Vence: 30 Nov 2025" />
+
+        <!-- Pomodoros -->
+        <TextView
+            android:id="@+id/tvPomodoros"
+            style="@style/TextAppearance.App.Body2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:layout_marginStart="40dp"
+            tools:text="3 pomodoros completados" />
+
+        <!-- Progress bar para tareas estimadas -->
+        <LinearLayout
+            android:id="@+id/layoutProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginStart="40dp"
+            android:orientation="vertical"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/progressTask"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:indicatorColor="@color/primary"
+                app:trackColor="@color/gray_light"
+                tools:progress="60" />
+
+            <TextView
+                android:id="@+id/tvProgress"
+                style="@style/TextAppearance.App.Body2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                tools:text="3/5 pomodoros completados" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

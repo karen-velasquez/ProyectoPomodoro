@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pomodoro Study Focus</string>
+
+    <!-- Autenticación -->
+    <string name="login">Iniciar Sesión</string>
+    <string name="register">Registrarse</string>
+    <string name="email">Correo electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="confirm_password">Confirmar contraseña</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="logout">Cerrar Sesión</string>
+
+    <!-- Navegación -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_pomodoro">Pomodoro</string>
+    <string name="nav_tasks">Tareas</string>
+    <string name="nav_goals">Metas</string>
+    <string name="nav_stats">Estadísticas</string>
+    <string name="nav_profile">Perfil</string>
+
+    <!-- Pomodoro -->
+    <string name="pomodoro_start">Iniciar</string>
+    <string name="pomodoro_pause">Pausar</string>
+    <string name="pomodoro_resume">Reanudar</string>
+    <string name="pomodoro_stop">Detener</string>
+    <string name="pomodoro_work">Trabajo</string>
+    <string name="pomodoro_short_break">Descanso Corto</string>
+    <string name="pomodoro_long_break">Descanso Largo</string>
+    <string name="pomodoro_sessions_completed">Sesiones completadas</string>
+
+    <!-- Bloqueo de TikTok -->
+    <string name="block_tiktok">Bloquear TikTok</string>
+    <string name="unblock_tiktok">Desbloquear TikTok</string>
+    <string name="tiktok_blocked">TikTok está bloqueado</string>
+    <string name="tiktok_block_message">¡Enfócate en tus estudios! TikTok está bloqueado durante tu sesión de estudio.</string>
+    <string name="enable_overlay_permission">Habilitar permiso de superposición</string>
+
+    <!-- Tareas -->
+    <string name="tasks_daily">Tareas Diarias</string>
+    <string name="tasks_weekly">Tareas Semanales</string>
+    <string name="task_add">Agregar Tarea</string>
+    <string name="task_edit">Editar Tarea</string>
+    <string name="task_delete">Eliminar Tarea</string>
+    <string name="task_complete">Completar</string>
+    <string name="task_title">Título</string>
+    <string name="task_description">Descripción</string>
+    <string name="task_priority">Prioridad</string>
+    <string name="task_due_date">Fecha límite</string>
+
+    <!-- Metas SMART -->
+    <string name="goals_smart">Metas SMART</string>
+    <string name="goal_add">Agregar Meta</string>
+    <string name="goal_edit">Editar Meta</string>
+    <string name="goal_delete">Eliminar Meta</string>
+    <string name="goal_specific">Específica</string>
+    <string name="goal_measurable">Medible</string>
+    <string name="goal_achievable">Alcanzable</string>
+    <string name="goal_relevant">Relevante</string>
+    <string name="goal_time_bound">Tiempo límite</string>
+    <string name="goal_progress">Progreso</string>
+
+    <!-- Estadísticas -->
+    <string name="stats_today">Hoy</string>
+    <string name="stats_week">Esta Semana</string>
+    <string name="stats_month">Este Mes</string>
+    <string name="stats_total_sessions">Sesiones Totales</string>
+    <string name="stats_total_time">Tiempo Total</string>
+    <string name="stats_tasks_completed">Tareas Completadas</string>
+    <string name="stats_streak">Racha</string>
+
+    <!-- Perfil -->
+    <string name="profile_edit">Editar Perfil</string>
+    <string name="profile_name">Nombre</string>
+    <string name="profile_photo">Foto de Perfil</string>
+    <string name="profile_settings">Configuración</string>
+
+    <!-- Configuración -->
+    <string name="settings_notifications">Notificaciones</string>
+    <string name="settings_pomodoro_duration">Duración del Pomodoro</string>
+    <string name="settings_short_break_duration">Duración del descanso corto</string>
+    <string name="settings_long_break_duration">Duración del descanso largo</string>
+    <string name="settings_auto_start_break">Iniciar descanso automáticamente</string>
+    <string name="settings_auto_start_pomodoro">Iniciar pomodoro automáticamente</string>
+
+    <!-- Notificaciones -->
+    <string name="notification_pomodoro_complete">¡Pomodoro completado!</string>
+    <string name="notification_break_complete">¡Descanso completado!</string>
+    <string name="notification_task_reminder">Recordatorio de tarea</string>
+
+    <!-- Servicio de Accesibilidad -->
+    <string name="accessibility_service_description">Este servicio permite bloquear TikTok durante tus sesiones de estudio para ayudarte a mantener el enfoque.</string>
+
+    <!-- Mensajes generales -->
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Eliminar</string>
+    <string name="edit">Editar</string>
+    <string name="ok">OK</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="loading">Cargando…</string>
+    <string name="error">Error</string>
+    <string name="success">Éxito</string>
+    <string name="confirm">Confirmar</string>
+</resources>
